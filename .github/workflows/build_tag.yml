@@ -5,6 +5,9 @@ on:
     tags:
       - v*
 
+permissions:
+  contents: read
+
 jobs:
   build-ipfix-collector:
     runs-on: [ubuntu-latest]
