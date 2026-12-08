@@ -5,6 +5,9 @@ on:
     types:
       - created
 
+permissions:
+  contents: write # required to upload release assets
+
 jobs:
   build-ipfix-collector:
     runs-on: [ubuntu-latest]
