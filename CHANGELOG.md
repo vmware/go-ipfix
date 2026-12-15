@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.  The format
 Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Unreleased
+## 0.19.0 12-14-2026
+### Changed
+- Upgrade github.com/pion/dtls/v3 from v3.1.8 to v3.1.16. (#487, #496)
+- Upgrade github.com/spf13/pflag from v1.0.10 to v1.1.0. (#493)
+- Upgrade github.com/klauspost/compress from v1.19.2 to v1.20.2. (#498)
 ## 0.18.0 09-02-2026
 ### Added
 - Add PolicyTypeK8sClusterNetworkPolicy in policy type enum. (#476, @Dyanngg)
